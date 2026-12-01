@@ -1,0 +1,8 @@
+# Copy to terraform.tfvars (git-ignored) and fill in.
+alert_email = "you@example.com"
+
+# Accounts made with AWS's new sign-up (Google, GitHub, Apple or Amazon login) can only
+# use their project's Region: see AWS Settings > Project > Overview. For example:
+# region = "ap-southeast-2"
+
+# project_name = "tenant-events"

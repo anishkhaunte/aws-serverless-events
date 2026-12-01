@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+
+# Terraform: state holds resource details, and tfvars holds your email; never commit them.
+# Do commit infra/.terraform.lock.hcl (it pins provider versions).
+infra/.terraform/
+infra/build/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+.DS_Store
