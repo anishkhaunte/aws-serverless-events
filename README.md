@@ -123,12 +123,20 @@ scripts/        smoke test and dead-letter queue demo
 
 ## Screenshots
 
-
-After deploying, save screenshots in docs/screenshots/ and uncomment these lines:
+**API call** (`make smoke`: POST an event, then GET it back)
 
 ![API call](docs/screenshots/api-call.png)
+
+**DynamoDB items**: events stored per tenant
+
 ![DynamoDB items](docs/screenshots/dynamodb-items.png)
+
+**CloudWatch Logs Insights**: structured logs across all three Lambdas
+
 ![CloudWatch Logs Insights](docs/screenshots/logs-insights.png)
+
+**Dead-letter queue alarm**: fires after `make poison`
+
 ![Dead-letter queue alarm](docs/screenshots/dlq-alarm.png)
 
 ## What I would add next
